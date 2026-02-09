@@ -6,7 +6,11 @@ import org.apache.http.message.BasicNameValuePair;
 
 import java.nio.charset.StandardCharsets;
 import java.util.*;
-
+/**
+ * Класс для парсинга HTTP-запроса с поддержкой query параметров.
+ * Реализовано для домашнего задания 1.2 "Формы и форматы передачи данных".
+ * Использует URLEncodedUtils из Apache HttpClient для обработки query строки.
+ */
 public class Request {
     private String method;
     private String uri;
